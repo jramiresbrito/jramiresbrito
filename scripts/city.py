@@ -6,8 +6,10 @@ building, and each lit floor at the top is a day with work on it. The guest towe
 window per visitor who asked for one, and the light board shows my newest articles.
 
 A README runs no code, so the picture is cut into pieces, and each piece is a link. Every
-piece exists four times: wide and phone, night and day. The browser picks one. A piece
-takes the same share of the width in both shapes, so the rows always close.
+piece exists three times: wide by night, wide by day, and a phone shape that holds both.
+(GitHub rewrites each rule that names the color scheme, so a rule cannot ask for a small
+screen and a dark theme at once.) A piece takes the same share of the width in both
+shapes, so the rows always close.
 
     python3 scripts/city.py            read the data, draw, and update README.md
     python3 scripts/city.py --offline  draw from the data saved by the last run
@@ -483,12 +485,17 @@ def fills(p):
     return "".join(".%s{fill:%s}" % kv for kv in p.items())
 
 
+def palette(p, used):
+    pick = lambda q: fills({k: v for k, v in q.items() if k in used})
+    return pick(p) if p else pick(DAY) + "@media(prefers-color-scheme:dark){%s}" % pick(NIGHT)
+
+
 def standalone(body, p, box=(0, 0, W, H), extra="", label=ALT):
     x, y, w, h = box
     body = re.sub(r' data-t="[^"]*"', "", body)
     used = set(re.findall(r'class="(\w+)', body))
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="%d %d %d %d" width="%d" height="%d" shape-rendering="crispEdges" role="img" aria-label="%s"><style>%s%s%s</style>%s</svg>\n'
-            % (x, y, w, h, w * 2, h * 2, html.escape(label), fills({k: v for k, v in p.items() if k in used}), MOTION + extra, STILL, body))
+            % (x, y, w, h, w * 2, h * 2, html.escape(label), palette(p, used), MOTION + extra, STILL, body))
 
 
 def shape(w):
@@ -520,18 +527,19 @@ def draw(ws, guests, titles):
     out.mkdir(exist_ok=True)
     for old in out.glob("*.svg"):
         old.unlink()
-    for form, w, news in (("wide", 480, 480), ("phone", 240, 170)):
+    wide, both = (("-night", NIGHT), ("-day", DAY)), (("", None),)
+    for form, w, news, looks in (("wide", 480, 480, wide), ("phone", 240, 170, both)):
         shape(w)
         for name, a, b, y0, y1, _, what in pieces():
             x0, x1 = round(a * W), round(b * W)
             body = slice_of(ws, guests, (x0, y0, x1 - x0, y1 - y0))
-            for mode, p in (("night", NIGHT), ("day", DAY)):
-                (out / ("%s-%s-%s.svg" % (name, form, mode))).write_text(standalone(body, p, (x0, y0, x1 - x0, y1 - y0), label=what))
+            for mode, p in looks:
+                (out / ("%s-%s%s.svg" % (name, form, mode))).write_text(standalone(body, p, (x0, y0, x1 - x0, y1 - y0), label=what))
         shape(news)
         long, board = ticker(titles)
         run = ".tick{animation:tick %ds linear infinite}@keyframes tick{to{transform:translateX(-%dpx)}}" % (long // 20, long)
-        for mode, p in (("night", NIGHT), ("day", DAY)):
-            (out / ("news-%s-%s.svg" % (form, mode))).write_text(standalone(board, p, (0, 0, news, 11), run, "My newest articles: " + "; ".join(titles)))
+        for mode, p in looks:
+            (out / ("news-%s%s.svg" % (form, mode))).write_text(standalone(board, p, (0, 0, news, 11), run, "My newest articles: " + "; ".join(titles)))
     shape(480)
 
 
@@ -541,9 +549,9 @@ def banner():
     for name, a, b, _, _, url, what in pieces() + [("news", 0, 1, 0, 11, "https://joaoramires.xyz/writing/", "My newest articles, on a light board")]:
         f = "city/%s-" % name
         line += (
-            '<a href="%s"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="%sphone-night.svg"><source media="(max-width: 600px)" srcset="%sphone-day.svg">'
+            '<a href="%s"><picture><source media="(max-width: 600px)" srcset="%sphone.svg">'
             '<source media="(prefers-color-scheme: dark)" srcset="%swide-night.svg"><img align="top" width="%s%%" src="%swide-day.svg" alt="%s"></picture></a>'
-            % (html.escape(url), f, f, f, ("%.4f" % ((b - a) * 100)).rstrip("0").rstrip("."), f, html.escape(what)))
+            % (html.escape(url), f, f, ("%.4f" % ((b - a) * 100)).rstrip("0").rstrip("."), f, html.escape(what)))
         if b == 1:
             rows.append(line)
             line = ""
