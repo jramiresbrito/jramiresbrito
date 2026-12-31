@@ -1,66 +1,21 @@
-### Hi, I'm João 👋
+<p><a href="https://jramiresbrito.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/sky-night.svg"><img align="top" width="100%" src="https://jramiresbrito.github.io/profile/sky-day.svg" alt="A pixel-art street in Belo Horizonte. Behind the Pampulha church, trees and small shops, each building is one week of my last year on GitHub: taller when I did more."></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-0-night.svg"><img align="top" width="12.1901%" src="https://jramiresbrito.github.io/profile/street-0-day.svg" alt="The street in front of my city"></picture></a><a href="https://joaoramires.xyz/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-1-night.svg"><img align="top" width="8.4711%" src="https://jramiresbrito.github.io/profile/street-1-day.svg" alt="About me: my career and my CV"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-2-night.svg"><img align="top" width="3.0992%" src="https://jramiresbrito.github.io/profile/street-2-day.svg" alt="The street in front of my city"></picture></a><a href="https://joaoramires.xyz/projects/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-3-night.svg"><img align="top" width="7.6446%" src="https://jramiresbrito.github.io/profile/street-3-day.svg" alt="My work: AI agents, accounting systems and more"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-4-night.svg"><img align="top" width="1.8595%" src="https://jramiresbrito.github.io/profile/street-4-day.svg" alt="The street in front of my city"></picture></a><a href="https://joaoramires.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-5-night.svg"><img align="top" width="7.6446%" src="https://jramiresbrito.github.io/profile/street-5-day.svg" alt="My 3D room: walk in and look around"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-6-night.svg"><img align="top" width="4.7521%" src="https://jramiresbrito.github.io/profile/street-6-day.svg" alt="The street in front of my city"></picture></a><a href="https://joaoramires.xyz/projects/black-mage/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-7-night.svg"><img align="top" width="10.124%" src="https://jramiresbrito.github.io/profile/street-7-day.svg" alt="Black Mage: a game I co-author"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-8-night.svg"><img align="top" width="3.0992%" src="https://jramiresbrito.github.io/profile/street-8-day.svg" alt="The street in front of my city"></picture></a><a href="https://mods.joaoramires.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-9-night.svg"><img align="top" width="6.1983%" src="https://jramiresbrito.github.io/profile/street-9-day.svg" alt="New Bark Town: my Pokemon Gold mods"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-10-night.svg"><img align="top" width="4.5455%" src="https://jramiresbrito.github.io/profile/street-10-day.svg" alt="The street in front of my city"></picture></a><a href="https://github.com/jramiresbrito/omarchy-bar-zoom"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-11-night.svg"><img align="top" width="7.6446%" src="https://jramiresbrito.github.io/profile/street-11-day.svg" alt="Bar zoom: my Omarchy plugin"></picture></a><a href="https://joaoramires.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-12-night.svg"><img align="top" width="15.9091%" src="https://jramiresbrito.github.io/profile/street-12-day.svg" alt="The end of the street"></picture></a><a href="https://github.com/jramiresbrito/jramiresbrito.github.io/issues/new?template=window.md&amp;title=Light+my+window"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/street-13-night.svg"><img align="top" width="6.8182%" src="https://jramiresbrito.github.io/profile/street-13-day.svg" alt="The guest tower: ask for a window"></picture></a><a href="https://jramiresbrito.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/road-night.svg"><img align="top" width="100%" src="https://jramiresbrito.github.io/profile/road-day.svg" alt="A bus on its way across the city"></picture></a><a href="https://joaoramires.xyz/writing/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://jramiresbrito.github.io/profile/news-night.svg"><img align="top" width="100%" src="https://jramiresbrito.github.io/profile/news-day.svg" alt="My newest articles"></picture></a></p>
 
-**Senior Software Engineer — I build correctness-critical fintech systems and the data platforms
-behind them, and I'm going deep into applied AI.**
+**I'm João Ramires, a senior applied AI engineer.** I build AI agents that people can trust with real work, and I lead the applied AI work at Run Finance. I bring a decade of building software to it, more than four years of that on accounting systems, where a wrong sign is a wrong ledger.
 
-A decade in software, the last four building the accounting platform that closes companies' books
-at [Blue Onion](https://www.blueonionlabs.com/). I work full-stack but go deepest where it's
-hardest to get right — **PostgreSQL at scale** and **double-entry accounting correctness**, where a
-wrong sign is a misstated ledger, not a cosmetic bug. I write the design doc before the code, and I
-care more about the problem than any single solution.
+The city above is my last year on GitHub: each building is one week, and a busier week stands taller. It rebuilds itself, and **the shops are doors. Click one.**
 
-#### 🎯 Now
+| 🏢 At work | 🌙 After hours |
+|:--|:--|
+| [**Console**](https://joaoramires.xyz/projects/console/): the agent our customers use to ask about their own accounting data | [**Agent framework**](https://joaoramires.xyz/projects/agent-framework/): a jail, a factory and an orchestrator for AI coding agents |
+| [**SRE agent**](https://joaoramires.xyz/projects/sre-agent/): fixes production bugs, and proves each fix with a test that fails without it | [**Black Mage**](https://joaoramires.xyz/projects/black-mage/): a game I co-author, with [the tools I draw and test it with](https://github.com/jramiresbrito/black-mage-tools) |
+| [**Accounting core**](https://joaoramires.xyz/projects/general-ledger/): double-entry books and PostgreSQL at scale | [**New Bark Town Mods**](https://mods.joaoramires.xyz): small comforts for Pokémon Gold |
 
-- **Accounting & general ledger** software (NetSuite / QuickBooks) over **millions of orders,
-  payments, and ledger entries** — a Rails + React app backed by a dbt / Airflow / BigQuery pipeline.
-- A **postgraduate in Applied AI Engineering** — RAG, autonomous agents via the **Model Context
-  Protocol (MCP)**, prompt engineering, and MLOps.
-- **Goal:** bring AI-first architecture into production *without* losing the reliability discipline
-  that financial software demands.
+**Start with one of these**
 
-#### 🧠 Ask me about
+- [Red without the fix: how my SRE agent proves its work](https://joaoramires.xyz/writing/fix-fails-first/)
+- [My jail: where coding agents work freely and can't reach what matters](https://joaoramires.xyz/writing/the-jail/)
+- [Cutting a 3D room's load freeze from 3.8 seconds to 0.66](https://joaoramires.xyz/writing/room-in-slices/)
 
-Double-entry accounting & GL integrations · PostgreSQL performance (partitioning, indexing,
-normalization-vs-denormalization trade-offs) · data pipelines · shipping LLMs & agents in real
-products.
+**The purple tower is yours.** [Ask for a window](https://github.com/jramiresbrito/jramiresbrito.github.io/issues/new?template=window.md&title=Light+my+window), and it lights up in a few minutes.
 
-#### 🛠️ Toolbox
-
-**Core**&nbsp;
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat&logo=rubyonrails&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-
-**Data**&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
-
-**AI**&nbsp;
-![LLMs & RAG](https://img.shields.io/badge/LLMs%20%26%20RAG-412991?style=flat&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=anthropic&logoColor=white)
-
-#### 📫 Reach me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaoramires/)
-
----
-
-<details>
-<summary>🧪 A few things I've built for fun & learning</summary>
-
-<br>
-
-- 💸 [Rocket Pay](https://github.com/jramiresbrito/rocketpay) — a fintech-style bank-account API in
-  **Elixir / Phoenix**. Functional programming is fun.
-- 📈 [Brokers API](https://github.com/jramiresbrito/brokers-api) ↔
-  [Exchange API](https://github.com/jramiresbrito/exchange-api) — a brokerage talking to a simulated
-  stock exchange (Rails, MongoDB, RabbitMQ), built for a Distributed Systems course.
-- 👩🏽‍💻 [HR App](https://github.com/jramiresbrito/grad_work_lab_pm_5) — pure Ruby, no framework:
-  hand-rolled MVC + Repository pattern over CSV persistence.
-
-</details>
+[Walk into my 3D room](https://joaoramires.xyz) · [About me](https://joaoramires.xyz/about/) · [LinkedIn](https://www.linkedin.com/in/joaoramires/) · me@joaoramires.xyz
