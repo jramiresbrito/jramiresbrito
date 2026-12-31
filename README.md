@@ -20,7 +20,7 @@
 #### Read one of these first
 
 - [Red without the fix: how my SRE agent proves its work](https://joaoramires.xyz/writing/fix-fails-first/)
-- [My jail: where coding agents work freely and can't reach what matters](https://joaoramires.xyz/writing/the-jail/)
+- [My agent framework now takes a change to main without me](https://joaoramires.xyz/writing/framework-without-me/)
 - [Cutting a 3D room's load freeze from 3.8 seconds to 0.66](https://joaoramires.xyz/writing/room-in-slices/)
 
 #### The guest tower has a window for you
